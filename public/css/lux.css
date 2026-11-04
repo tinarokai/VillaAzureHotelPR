@@ -438,3 +438,10 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.16;letter-spa
   .sec--services .strip figure.tall{grid-column:span 12;aspect-ratio:16/10;}
   .sec--services .strip figure.wide{grid-column:span 6;aspect-ratio:1/1;}
 }
+
+/* ===== Availability search band (Guesty) ===== */
+.avail{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0 34px;text-align:center;}
+.avail .lbl{display:inline-block;margin-bottom:14px;}
+.avail-bar{max-width:980px;margin:0 auto;min-height:60px;}
+.avail-bar .guesty-widget__container{justify-content:center!important;}
+@media(max-width:760px){.avail{padding:24px 0 28px;}.avail .lbl{margin-bottom:12px;}}
